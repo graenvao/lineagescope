@@ -1,0 +1,60 @@
+MIT License
+
+Copyright (c) 2026 Muhammad Revo Akbar Alrasyid
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Data carve-out
+
+The license above covers only the LineageScope source code and
+documentation written by Muhammad Revo Akbar Alrasyid. It does not
+cover, and grants no rights in, the data files distributed with or
+loaded by this project, including, by filename: data/wormguides-nuclei/t001-nuclei to
+t400-nuclei, data/embryo.json, data/embryo.columnar.json,
+app-patty-ambig2/data/embryo.columnar.json and the same
+embryo.columnar.json / embryo.json copies under any other app-*/
+or zenodo-demo/ folder, data/expression.json,
+data/expression-audit.json, data/expression-shards-audit.json,
+data/gene-marker-audit.json, data/genes/*.json (all gene
+shards), data/geo/* and data/raw/* (GEO source files), and any
+file derived from them, under any name.
+
+Cell positions in those files are derived from the WormGUIDES
+AceTree nuclei files (Santella et al., BMC Bioinformatics 16:189,
+2015, doi:10.1186/s12859-015-0627-8; source repository
+https://github.com/tangydoris/WormGUIDES). That repository states no
+license for the nuclei files, and no license over the positions is
+claimed or granted here. The positions are not labeled CC-BY, CC0,
+or open data. Anyone redistributing the data files must check the
+terms with the source; this file grants them nothing.
+
+Gene expression values in those files are derived aggregates of GEO
+accession GSE126954 (Packer et al., Science 365, eaax1971, 2019,
+doi:10.1126/science.aax1971). NCBI places no restrictions on use or
+distribution of GEO data and grants no license of its own; possible
+submitter rights are preserved. The raw GEO files are not
+redistributed here.
+
+Vendored third-party code keeps its own license, including Three.js
+(MIT, see app-patty-ambig2/vendor/LICENSE-three.txt in the
+default build; the same file ships beside three.module.min.js
+in every app-*/vendor/ folder).
+
+Nothing in this project implies endorsement by the Bao or Mohler
+laboratories, WormGUIDES, Packer, Waterston, Murray, or NCBI.
